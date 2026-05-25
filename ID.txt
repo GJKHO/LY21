@@ -1,0 +1,5 @@
+# Adsgram Block IDs
+# 激励广告（Reward）：纯数字
+REWARD_BLOCK_ID=32378
+# 插屏广告（Interstitial）：必须加 int- 前缀
+INT_BLOCK_ID=int-32379
